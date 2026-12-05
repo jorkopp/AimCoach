@@ -1,0 +1,348 @@
+body {
+    margin: 0px;
+    padding: 0px;
+}
+
+.logo{
+    position:absolute;
+    top: 10px;
+    right:10px;
+    width:150px;
+    height:150px;
+}
+
+.easyTarget{
+    position:absolute;
+    width:300px;
+    height:300px;
+    transform: translate(-50%, -50%)
+}
+
+
+.basicText{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.buttonText{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style:bold;
+    font-size: 30pt;
+    color:rgb(56, 56, 56);
+}
+
+.descriptionText{
+    position:absolute;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style:italic;
+    color:rgb(90, 112, 112);
+    transform: translate(-50%, -50%)
+}
+
+.smallText{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 12pt;
+    color: black;
+    position:absolute;
+}
+
+.header {
+    position:relative;
+    box-sizing: border-box;
+    width: 100%;
+    height: 20vh;
+    background-color: rgb(160, 190, 208);
+    border-collapse: collapse;
+    border: 2px solid rgb(47, 75, 88);
+}
+
+.main {
+    position:relative;
+    box-sizing: border-box;
+    width: 100%;
+    height: 80vh;
+    background-color: rgb(205, 232, 255);
+    border-collapse: collapse;
+    border: 2px solid rgb(47, 75, 88)
+}
+
+.smallButton {
+    width: 400px;
+    height: 80px;
+    background-color:rgb(243, 240, 194);
+    border-collapse: collapse;
+    border: 4px solid rgb(47, 75, 88);
+    border-radius: 10px;
+    position:absolute;
+    transform: translate(-50%, -50%);
+}
+
+.largeButton {
+    width: 300px;
+    height: 200px;
+    background-color: rgb(233, 225, 117);
+    border-collapse: collapse;
+    border: 4px solid rgb(47, 75, 88);
+    border-radius: 10px;
+    position:absolute;
+    transform: translate(-50%, -50%);
+}
+
+.resultBox {
+
+    width: 350px;
+    height: 250px;
+    background-color:rgb(43, 103, 156);
+    border-collapse: collapse;
+    border: 4px solid rgb(47, 75, 88);
+    border-radius: 10px;
+    position:absolute;
+    transform: translate(-50%, -50%);
+
+}
+
+.boxDesc {
+    position:absolute;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size:16pt;
+    font-style: bold;
+    color: rgb(218, 218, 218);
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.boxText{
+    position:absolute;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size:28pt;
+    font-style: bold;
+    color: rgb(147, 203, 230);
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.authForm {
+    display: flex;
+    height: 100%;
+    overflow-y: auto;
+    padding: 1.5vh 0;
+    box-sizing: border-box;
+}
+
+.loginBox {
+    margin: auto;
+    width: min(750px, 92%);
+    padding: clamp(12px, 3vh, 48px) 8%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: clamp(6px, 1.5vh, 20px);
+    background-color: rgb(160, 190, 208);
+    border: 4px solid rgb(47, 75, 88);
+    border-radius: 10px;
+}
+
+.formField {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    width: 100%;
+}
+
+.authLink {
+    margin: 0;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 12pt;
+    color: rgb(47, 75, 88);
+}
+
+.inputBox {
+    width: 100%;
+    max-width: 450px;
+    padding: 10px;
+    border: 1px solid rgb(180, 180, 180);
+    border-radius: 8px;
+    background-color: white;
+    color: rgb(70, 70, 70);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.inputBox:focus {
+    border-color: rgb(100, 130, 145);
+}
+
+.inputLabel {
+    color: rgb(70, 70, 70);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: clamp(18px, 2.6vh, 24px);
+}
+
+.submitButton{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: clamp(20pt, 3.4vh, 30pt);
+    color:rgb(56, 56, 56);
+    width: min(400px, 100%);
+    height: clamp(56px, 9vh, 80px);
+    flex-shrink: 0;
+    margin-top: clamp(4px, 1.5vh, 16px);
+    background-color: rgb(233, 225, 117);
+    border: 4px solid rgb(47, 75, 88);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+a.largeButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+a.largeButton:hover,
+.submitButton:hover {
+    background-color: rgb(243, 237, 150);
+}
+
+.formMessage {
+    margin: 0;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14pt;
+    color: rgb(47, 75, 88);
+}
+
+.formError {
+    color: rgb(140, 0, 0);
+}
+
+#game {
+    user-select: none;
+    -webkit-user-select: none;
+    cursor: crosshair;
+    overflow: hidden;
+}
+
+#target {
+    cursor: crosshair;
+}
+
+.resultsLayout {
+    position: absolute;
+    top: 26%;
+    bottom: 2%;
+    left: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4vh;
+}
+
+.resultRow,
+.buttonRow {
+    display: flex;
+    justify-content: center;
+    width: 92%;
+}
+
+.resultRow {
+    gap: 2%;
+}
+
+.buttonRow {
+    gap: 4%;
+}
+
+.resultRow .resultBox {
+    position: relative;
+    transform: none;
+    box-sizing: border-box;
+    flex: 1 1 0;
+    max-width: 350px;
+    min-width: 0;
+    height: clamp(140px, 30vh, 250px);
+}
+
+.buttonRow .smallButton {
+    position: relative;
+    transform: none;
+    flex: 0 1 400px;
+    min-width: 0;
+    height: clamp(56px, 9vh, 80px);
+}
+
+.resultRow .boxDesc,
+.resultRow .boxText {
+    margin: 0;
+    white-space: nowrap;
+}
+
+.resultRow .boxText {
+    font-size: clamp(18pt, 2.2vw, 28pt);
+}
+
+.buttonRow .buttonText {
+    font-size: clamp(18pt, 2.2vw, 30pt);
+}
+
+.saveStatus {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+    font-size: 12pt;
+    color: rgb(90, 112, 112);
+    text-align: center;
+}
+
+@media (max-height: 700px) {
+    .inputBox {
+        padding: 7px 10px;
+        font-size: 18px;
+    }
+
+    .inputLabel {
+        font-size: 16px;
+    }
+
+    .formField {
+        gap: 2px;
+    }
+
+    .submitButton {
+        height: 48px;
+        font-size: 18pt;
+    }
+}
+
+.difficultyRow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 94%;
+    display: flex;
+    justify-content: center;
+    gap: clamp(24px, 4vw, 60px);
+}
+
+.difficultyRow .largeButton {
+    position: relative;
+    transform: none;
+    flex: 0 1 300px;
+    min-width: 0;
+    height: clamp(140px, 26vh, 200px);
+}
+
+.difficultyRow .buttonText {
+    font-size: clamp(20pt, 2.6vw, 30pt);
+}
