@@ -13,9 +13,11 @@ session_start();
 
         <div class="main">
 
-            <h1 class="descriptionText" style="font-size:12pt; left:10%; top:0%;">Time: Time's Up!</h1>
-            <h1 id="hitsText" class="descriptionText" style="font-size:12pt; left:50%; top:0%;">Hits: –</h1>
-            <h1 id="accuracyText" class="descriptionText" style="font-size:12pt; left:90%; top:0%;">Accuracy: –</h1>
+            <div class="statBar">
+                <h1 class="statText">Time: Time's Up!</h1>
+                <h1 id="hitsText" class="statText">Hits: –</h1>
+                <h1 id="accuracyText" class="statText">Accuracy: –</h1>
+            </div>
 
             <h1 class="descriptionText" style="font-size:clamp(24pt, 5vh, 36pt); left:50%; top:10%;">Game Over</h1>
             <h1 id="summaryText" class="descriptionText" style="font-size:12pt; left:50%; top:20%;">Difficulty: – · Score: –</h1>

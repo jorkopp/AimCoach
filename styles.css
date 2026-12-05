@@ -346,3 +346,35 @@ a.largeButton:hover,
 .difficultyRow .buttonText {
     font-size: clamp(20pt, 2.6vw, 30pt);
 }
+
+.statBar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 8px 2%;
+    box-sizing: border-box;
+}
+
+.statText {
+    margin: 0;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+    font-size: 12pt;
+    color: rgb(90, 112, 112);
+    white-space: nowrap;
+}
+
+.statText:nth-child(1) {
+    text-align: left;
+}
+
+.statText:nth-child(2) {
+    text-align: center;
+}
+
+.statText:nth-child(3) {
+    text-align: right;
+}

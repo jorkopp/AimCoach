@@ -25,9 +25,11 @@ $safeDifficulty = htmlspecialchars($difficulty, ENT_QUOTES, 'UTF-8');
 
         <div id="game" class="main" data-difficulty="<?php echo $safeDifficulty; ?>">
 
-            <h1 id="timeText" class="descriptionText" style="font-size:12pt; left:10%; top:0%;">Time: 30 seconds</h1>
-            <h1 id="hitsText" class="descriptionText" style="font-size:12pt; left:50%; top:0%;">Hits: 0</h1>
-            <h1 id="accuracyText" class="descriptionText" style="font-size:12pt; left:90%; top:0%;">Accuracy: N/A%</h1>
+            <div class="statBar">
+                <h1 id="timeText" class="statText">Time: 30 seconds</h1>
+                <h1 id="hitsText" class="statText">Hits: 0</h1>
+                <h1 id="accuracyText" class="statText">Accuracy: N/A%</h1>
+            </div>
 
             <img id="target" class="easyTarget" src="./assets/target.png" alt="Target" style="top:50%; left:50%">
             <h1 id="hintText" class="descriptionText" style="font-size:12pt; left:50%; top:80%;">Difficulty: <?php echo $safeDifficulty; ?> - click the target to begin!</h1>

@@ -60,7 +60,7 @@ $averageHitMs = count($hitTimes) > 0
         .statCard {
             flex: 1;
             min-width: 150px;
-            background-color: white;
+            background-color: #e9e175;
             border: 2px solid #2f4b58;
             border-radius: 10px;
             padding: 20px;
@@ -70,7 +70,7 @@ $averageHitMs = count($hitTimes) > 0
         table {
             width: 100%;
             border-collapse: collapse;
-            background-color: white;
+            background-color: #e9e175;
         }
 
         th, td {
@@ -91,16 +91,11 @@ $averageHitMs = count($hitTimes) > 0
 
 <body>
 
+    <?php require __DIR__ . '/includes/header.php'; ?>
+
     <div class="historyContainer">
 
-        <a href="index.php">Home</a> |
-        <a href="logout.php">Logout</a>
-
         <h1>Player History</h1>
-
-        <p>Welcome, 
-            <?php echo htmlspecialchars($_SESSION['username']); ?>
-        </p>
 
         <div class="summary">
 
